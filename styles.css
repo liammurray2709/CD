@@ -215,3 +215,19 @@ a:focus-visible, button:focus-visible { outline: 3px solid #ffbd4a; outline-offs
   .dropdown-menu a { padding: 10px; color: #d7e3ed; }
   .dropdown-menu a:hover, .dropdown-menu a:focus-visible { color: #91e3ef; background: rgba(255,255,255,.06); }
 }
+
+/* Linked service pillars in the operating model section */
+.framework-intro { margin: 15px 0 0 !important; color: #d7e4ed !important; font-size: 15px !important; }
+.framework-service-list { display: grid; margin: 20px 0 10px; border-top: 1px solid rgba(168,198,217,.24); }
+.framework-service-link { display: grid; grid-template-columns: 76px minmax(0,1fr) 18px; align-items: center; gap: 10px; padding: 13px 4px; border-bottom: 1px solid rgba(168,198,217,.24); color: white; text-decoration: none; transition: padding .18s ease, color .18s ease; }
+.framework-service-link:hover { padding-left: 9px; color: #9ce8f1; }
+.framework-service-kicker { color: #65d8e6; font-size: 9px; font-weight: 800; letter-spacing: .12em; }
+.framework-service-desc strong, .framework-service-desc small { display: block; }
+.framework-service-desc strong { font: 700 14px/1.35 Manrope,sans-serif; }
+.framework-service-desc small { margin-top: 2px; color: #bacbd8; font-size: 11px; line-height: 1.4; }
+.framework-service-arrow { justify-self: end; color: #7edce9; font-size: 15px; }
+@media (max-width: 390px) {
+  .framework-service-link { grid-template-columns: 63px minmax(0,1fr) 15px; gap: 7px; }
+  .framework-service-desc strong { font-size: 12px; }
+  .framework-service-desc small { font-size: 10px; }
+}
