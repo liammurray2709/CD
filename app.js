@@ -14,6 +14,8 @@ if (menuButton && navigation) {
       menuButton.setAttribute("aria-expanded", "false");
       menuButton.querySelector(".sr-only").textContent = "Open navigation";
       navigation.classList.remove("is-open");
+      const servicesMenu = navigation.querySelector(".nav-dropdown");
+      if (servicesMenu) servicesMenu.open = false;
     }
   });
 }
