@@ -23,7 +23,17 @@
       <span class="sr-only">Open navigation</span><span class="menu-icon" aria-hidden="true"></span>
     </button>
     <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-      <a href="#services">Services</a>
+      <details class="nav-dropdown">
+        <summary>Services <span class="dropdown-chevron" aria-hidden="true"></span></summary>
+        <div class="dropdown-menu" aria-label="Services page sections">
+          <a href="#overview">Services overview</a>
+          <a href="#managed-it">Managed IT</a>
+          <a href="#cyber-resilience">Cyber &amp; Resilience</a>
+          <a href="#automation">AI-powered automation</a>
+          <a href="#operating-model">How the pillars connect</a>
+          <a href="#diagnostics">Assessments</a>
+        </div>
+      </details>
       <a href="https://staging.caseddimensions.com/industries/">Industries</a>
       <a href="https://staging.caseddimensions.com/evidence-library/">Evidence</a>
       <a href="https://staging.caseddimensions.com/decision-guides/">Decision Guides</a>
@@ -34,7 +44,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="page-title">
+    <section class="hero" id="overview" aria-labelledby="page-title">
       <div class="hero-inner">
         <p class="eyebrow"><span class="eyebrow-line"></span> Services</p>
         <h1 id="page-title">Three pillars.<br><span>One accountable</span><br>technology partner.</h1>
@@ -61,21 +71,21 @@
       </div>
 
       <div class="service-grid">
-        <article class="service-card">
+        <article class="service-card" id="managed-it">
           <div class="card-top"><span class="card-number">01</span><span class="card-symbol symbol-operate" aria-hidden="true">O</span></div>
           <p class="card-label">Operate</p>
           <h3>Managed IT</h3>
           <p>Dependable IT support, secure Microsoft services and clear ownership of day-to-day operations.</p>
           <a class="card-link" href="https://staging.caseddimensions.com/contact/?offer=technology-control-review">Explore managed IT <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="service-card">
+        <article class="service-card" id="cyber-resilience">
           <div class="card-top"><span class="card-number">02</span><span class="card-symbol symbol-protect" aria-hidden="true">P</span></div>
           <p class="card-label">Protect</p>
           <h3>Cyber &amp; Resilience</h3>
           <p>A clearer view of cyber risk, named owners, practical controls and evidence of readiness.</p>
           <a class="card-link" href="https://staging.caseddimensions.com/contact/?offer=cyber-risk-to-decisions">Explore cyber &amp; resilience <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="service-card">
+        <article class="service-card" id="automation">
           <div class="card-top"><span class="card-number">03</span><span class="card-symbol symbol-transform" aria-hidden="true">T</span></div>
           <p class="card-label">Transform</p>
           <h3>AI-powered business automation</h3>
@@ -85,7 +95,7 @@
       </div>
     </section>
 
-    <section class="framework-section" aria-labelledby="framework-title">
+    <section class="framework-section" id="operating-model" aria-labelledby="framework-title">
       <div class="framework-copy">
         <p class="eyebrow">One connected operating model</p>
         <h2 id="framework-title">Operate. Protect. Transform.</h2>
